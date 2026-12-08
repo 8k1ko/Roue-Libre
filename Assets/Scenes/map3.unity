@@ -2948,7 +2948,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4546757602308908, guid: e6d09f7bafade7b4c8b283d037f37cf6, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1571396058}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1509186335040420, guid: e6d09f7bafade7b4c8b283d037f37cf6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 20231378}
   m_SourcePrefab: {fileID: 100100000, guid: e6d09f7bafade7b4c8b283d037f37cf6, type: 3}
 --- !u!1 &20231376 stripped
 GameObject:
@@ -2960,6 +2963,21 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4546757602308908, guid: e6d09f7bafade7b4c8b283d037f37cf6, type: 3}
   m_PrefabInstance: {fileID: 20231375}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &20231378
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 20231376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64733898df932984eaea108fb971e20a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlotteEtTourne
+  amplitude: 0.2
+  vitesse: 2
+  rotation: 60
 --- !u!1001 &20263712
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -62654,6 +62672,21 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4546757602308908, guid: e6d09f7bafade7b4c8b283d037f37cf6, type: 3}
   m_PrefabInstance: {fileID: 1645627786}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &567363989
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 567363986}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64733898df932984eaea108fb971e20a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlotteEtTourne
+  amplitude: 0.2
+  vitesse: 2
+  rotation: 60
 --- !u!4 &567720961 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 479420, guid: 8e6be04d8370d1c4fa754d22592984f1, type: 3}
@@ -71013,8 +71046,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 2.1, y: -3.3}
-  m_SizeDelta: {x: 60, y: 60}
+  m_AnchoredPosition: {x: 0.0000085831, y: -3.5}
+  m_SizeDelta: {x: 33.9071, y: 33.9071}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &640874430
 MonoBehaviour:
@@ -71029,7 +71062,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0, b: 0, a: 1}
+  m_Color: {r: 1, g: 0, b: 0, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -101945,6 +101978,21 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4546757602308908, guid: e6d09f7bafade7b4c8b283d037f37cf6, type: 3}
   m_PrefabInstance: {fileID: 1851480752}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &929398486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 929398483}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64733898df932984eaea108fb971e20a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlotteEtTourne
+  amplitude: 0.2
+  vitesse: 2
+  rotation: 60
 --- !u!1001 &929839600
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -183241,7 +183289,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4546757602308908, guid: e6d09f7bafade7b4c8b283d037f37cf6, type: 3}
       insertIndex: -1
       addedObject: {fileID: 795877205}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1509186335040420, guid: e6d09f7bafade7b4c8b283d037f37cf6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 567363989}
   m_SourcePrefab: {fileID: 100100000, guid: e6d09f7bafade7b4c8b283d037f37cf6, type: 3}
 --- !u!1 &1645890462
 GameObject:
@@ -186366,8 +186417,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 26e54e5a728a9234ab24fcf1460ed8a2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  MoveSpeed: 2
-  SprintSpeed: 5.335
+  MoveSpeed: 3.5
+  SprintSpeed: 6.5
   RotationSmoothTime: 0.12
   SpeedChangeRate: 10
   LandingAudioClip: {fileID: 8300000, guid: ff697d3070687ce4583faa0561a145a2, type: 3}
@@ -207191,7 +207242,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4546757602308908, guid: e6d09f7bafade7b4c8b283d037f37cf6, type: 3}
       insertIndex: -1
       addedObject: {fileID: 70909246}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1509186335040420, guid: e6d09f7bafade7b4c8b283d037f37cf6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 929398486}
   m_SourcePrefab: {fileID: 100100000, guid: e6d09f7bafade7b4c8b283d037f37cf6, type: 3}
 --- !u!4 &1851930642 stripped
 Transform:
