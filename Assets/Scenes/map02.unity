@@ -9724,6 +9724,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1906068340}
+        m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
+        m_MethodName: Stop
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!135 &86920358
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -121880,6 +121892,18 @@ MonoBehaviour:
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1850775347}
+        m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
+        m_MethodName: Stop
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -245846,7 +245870,6 @@ SceneRoots:
   - {fileID: 1074483201}
   - {fileID: 2067029580}
   - {fileID: 759317208}
-  - {fileID: 1850775348}
   - {fileID: 521968175}
   - {fileID: 2036041538}
   - {fileID: 434906362}
@@ -245945,7 +245968,6 @@ SceneRoots:
   - {fileID: 2117745135}
   - {fileID: 972803324}
   - {fileID: 1774898457}
-  - {fileID: 1906068341}
   - {fileID: 173550106}
   - {fileID: 220889765}
   - {fileID: 1159882013}
@@ -246155,6 +246177,8 @@ SceneRoots:
   - {fileID: 835958757}
   - {fileID: 137394620}
   - {fileID: 1337644547}
+  - {fileID: 1906068341}
+  - {fileID: 1850775348}
   - {fileID: 1385201781}
   - {fileID: 1005602122}
   - {fileID: 1683256099}
