@@ -26591,7 +26591,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8508746255463753411, guid: c3ee25920c97774498da164f5a481ce9, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -136760,6 +136760,26 @@ PrefabInstance:
     - target: {fileID: 4614989088465355317, guid: ef0ed850fa26118439773b3d3574c6b5, type: 3}
       propertyPath: m_Name
       value: MenuPause
+      objectReference: {fileID: 0}
+    - target: {fileID: 8031265412049385610, guid: ef0ed850fa26118439773b3d3574c6b5, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.6095624
+      objectReference: {fileID: 0}
+    - target: {fileID: 8514294160936580238, guid: ef0ed850fa26118439773b3d3574c6b5, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.7249
+      objectReference: {fileID: 0}
+    - target: {fileID: 8556123641939350915, guid: ef0ed850fa26118439773b3d3574c6b5, type: 3}
+      propertyPath: m_Color.b
+      value: 0.32156864
+      objectReference: {fileID: 0}
+    - target: {fileID: 8556123641939350915, guid: ef0ed850fa26118439773b3d3574c6b5, type: 3}
+      propertyPath: m_Color.g
+      value: 0.34509805
+      objectReference: {fileID: 0}
+    - target: {fileID: 8556123641939350915, guid: ef0ed850fa26118439773b3d3574c6b5, type: 3}
+      propertyPath: m_Color.r
+      value: 0.7960785
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
